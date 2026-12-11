@@ -6,7 +6,8 @@
 
 <br><br>
 
-I am a university student of Computer and Systems Engineering at Antenor Orrego Private University. I love learning and building something new, productive, innovative and creative.
+
+I am a computer and systems engineer. I love learning and building something new, productive, innovative and creative.
 * **I am interested in web design, Android development.**
 - 🌱 I’m currently learning ...
   - Angular
